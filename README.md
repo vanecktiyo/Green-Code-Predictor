@@ -1,6 +1,7 @@
 #  Green Code Predictor
 
-![alt text](<Capture d'écran 2026-04-21 133357.png>)
+![Uploading Capture d'écran 2026-04-21 133357.png…]()
+
 
 Predict energy consumption and CO2 emissions from Python code using machine learning and AST analysis.
 
