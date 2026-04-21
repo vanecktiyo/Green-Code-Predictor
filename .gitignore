@@ -48,6 +48,11 @@ Thumbs.db
 # Temporary files
 *.tmp
 *~
+
+# CSV files (large datasets)
+*.csv
+data/input/*.csv
+data/output/*.csv
 temp/
 tmp/
 
