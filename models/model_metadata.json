@@ -1,0 +1,24 @@
+{
+  "model_name": "Linear Regression",
+  "selected_features": [
+    "loops_while",
+    "loops_total",
+    "functions",
+    "function_calls",
+    "tree_depth",
+    "cyclomatic_complexity",
+    "lines_of_code",
+    "has_recursion",
+    "nested_loops_depth",
+    "avg_function_length"
+  ],
+  "is_linear": true,
+  "r2_score": 0.9901507986108546,
+  "rmse": 0.05732647086358727,
+  "mae": 0.04390504473264601,
+  "cv_mean": 0.9901162286709745,
+  "cv_std": 0.0034856797665106932,
+  "n_samples": 1014,
+  "feature_count_original": 15,
+  "feature_count_selected": 10
+}

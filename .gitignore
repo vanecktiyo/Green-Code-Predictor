@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# LaTeX
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.tex
+
+# Temporary files
+*.tmp
+*~
+temp/
+tmp/
+
+# Generated presentations
+presentation(1).html
+Green_Code_Predictor_Presentation.pptx
+generate_powerpoint.py
+
+# Screenshots
+Capture d'écran*.png
+
+# Generated HTML
+site_html/
+
+# Local test files
+test_clean.py
+test_examples.py
+test_models.py
+quick_test.py
+EXAMPLES_TO_TEST.md
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model artifacts (optional, can be large)
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Data (if too large)
+# data/
+
+# Reports (generated)
+# reports/*.html
+# reports/*.pdf
+
+# Environment variables
+.env
+.env.local
